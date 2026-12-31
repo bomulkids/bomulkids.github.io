@@ -1,0 +1,8 @@
+.intro .obj{border-radius:22%;width:min(56%,230px);margin:8px auto 0}
+.intro h1{overflow-wrap:break-word}
+@media(min-width:760px){.intro .obj{width:min(100%,360px);margin:0 auto;justify-self:center}}
+.buddy-arcade.page{--g:#d5c9f3}
+.mischief-market.page{--g:#f5d0a9}
+.lantern-turtle.page{--g:#bfe0c6}
+.sneaky-palanquin.page{--g:#f8dd9b}
+.tippy-ferry.page{--g:#bde2f4}
