@@ -3,133 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tencade 텐케이드</title>
-<meta name="description" content="가볍게 즐기는 게임과 앱을 만듭니다. Small games and apps to enjoy anytime.">
+<title>Tencade 텐케이드 | 혼자서도 둘이서도 즐기는 작은 게임</title>
+<meta name="description" content="모래 그림, 방 정리, 화살표, 숨은 물건 찾기 퍼즐과 둘이 하는 고양이 게임이 있습니다. 게임마다 하는 방법과 화면을 볼 수 있습니다.">
 <link rel="canonical" href="https://tencade.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cpath d='M9 8h14v4h-5v12h-4V12H9z' fill='%23fff'/%3E%3C/svg%3E">
-<script>
-  // 기기의 언어가 한국어면 한국어, 아니면 영어. 위쪽의 단추로 변경 가능
-  (function () {
-    var asked = /[?&]lang=(ko|en)\b/.exec(location.search);
-    var lang = asked ? asked[1] : /^ko/i.test(navigator.language || '') ? 'ko' : 'en';
-    document.documentElement.lang = lang;
-    document.documentElement.className = 'one';
-  })();
-</script>
-<style>
-  :root { --ink: #23211e; --muted: #5f5a52; --line: #e4ddcf; --bg: #faf7f0; --card: #fff; --accent: #0f766e; color-scheme: light dark; }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink: #f1ede4; --muted: #b5aea1; --line: #3a3731; --bg: #1a1916; --card: #24221e; --accent: #5ec4b6; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 -apple-system, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
-  main { max-width: 760px; margin: 0 auto; padding: 28px 16px 56px; }
-  header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
-  h1 { font-size: 2.1rem; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 6px; }
-  header p { margin: 0; color: var(--muted); }
-  .langs { display: flex; gap: 4px; flex: none; }
-  .langs a { padding: 10px 8px; font-size: .9rem; }
-  html[lang="ko"] .langs a[hreflang="ko"], html[lang="en"] .langs a[hreflang="en"] { color: var(--ink); text-decoration: none; }
-  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
-  li { display: flex; gap: 16px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
-  li img { flex: none; width: 64px; height: 64px; border-radius: 14px; }
-  h2 { font-size: 1.1rem; line-height: 1.4; margin: 0; }
-  li p { margin: 2px 0 0; color: var(--muted); }
-  .links { display: flex; flex-wrap: wrap; gap: 0 18px; }
-  .links a { display: inline-block; padding: 8px 0 4px; font-size: .95rem; }
-  a { color: var(--accent); font-weight: 600; text-underline-offset: 3px; }
-  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
-  footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); }
-  footer p { margin: 4px 0; }
-  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .one[lang="ko"] span[lang="en"], .one[lang="en"] span[lang="ko"] { display: none; }
-</style>
+<link rel="alternate" hreflang="ko" href="https://tencade.com/">
+<link rel="alternate" hreflang="en" href="https://tencade.com/en/">
+<link rel="alternate" hreflang="ja" href="https://tencade.com/ja/">
+<link rel="alternate" hreflang="de" href="https://tencade.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://tencade.com/en/">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/icon-96.png" sizes="96x96" type="image/png">
+<link rel="stylesheet" href="/site-171b7cf9.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tencade">
+<meta property="og:title" content="Tencade 텐케이드 | 혼자서도 둘이서도 즐기는 작은 게임">
+<meta property="og:description" content="모래 그림, 방 정리, 화살표, 숨은 물건 찾기 퍼즐과 둘이 하는 고양이 게임이 있습니다. 게임마다 하는 방법과 화면을 볼 수 있습니다.">
+<meta property="og:url" content="https://tencade.com/">
+<meta property="og:image" content="https://tencade.com/link.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Tencade","alternateName":"텐케이드","url":"https://tencade.com/","inLanguage":"ko","publisher":{"@type":"Organization","name":"Tencade","url":"https://tencade.com/"}}</script>
 </head>
 <body>
-<main>
-<header>
-<div>
-<h1>Tencade</h1>
-<p><span lang="ko">가볍게 즐기는 게임과 앱을 만듭니다.</span> <span lang="en">Small games and apps to enjoy anytime.</span></p>
-</div>
-<nav class="langs" aria-label="Language">
-<a href="?lang=ko" hreflang="ko" lang="ko">한국어</a>
-<a href="?lang=en" hreflang="en" lang="en">English</a>
-</nav>
-</header>
-
-<ul>
-<li>
-<img src="icons/bomulkids.webp" width="64" height="64" alt="">
-<div>
-<h2><span lang="ko">보물키즈</span> <span lang="en">bomulkids</span></h2>
-<p><span lang="ko">아이가 직접 일과를 끝내고, 모은 별로 알콩이를 키우는 일과표입니다.</span> <span lang="en">A routine chart kids use on their own. Finish routines, earn stars and raise an Egglet.</span></p>
-<p class="links"><a href="bomulkids/"><span class="vh"><span lang="ko">보물키즈</span> <span lang="en">bomulkids</span></span> <span lang="ko">소개</span> <span lang="en">About</span></a>
-<a href="privacy.html"><span class="vh"><span lang="ko">보물키즈</span> <span lang="en">bomulkids</span></span> <span lang="ko">개인정보처리방침</span> <span lang="en">Privacy Policy</span></a></p>
-</div>
-</li>
-<li>
-<img src="icons/postcard-puzzle.webp" width="64" height="64" alt="">
-<div>
-<h2><span lang="ko">엽서 퍼즐</span> <span lang="en">Postcard Puzzle</span></h2>
-<p><span lang="ko">흩어진 조각을 끌어 바꾸고 그림을 완성해 엽서첩을 채워 보세요.</span> <span lang="en">Drag pieces, join matching neighbors, and fill your postcard album.</span></p>
-<p class="links"><a href="postcard-puzzle/privacy.html"><span class="vh"><span lang="ko">엽서 퍼즐</span> <span lang="en">Postcard Puzzle</span></span> <span lang="ko">개인정보처리방침</span> <span lang="en">Privacy Policy</span></a></p>
-</div>
-</li>
-<li>
-<img src="icons/arrow-keys.webp" width="64" height="64" alt="">
-<div>
-<h2><span lang="ko">방향키</span> <span lang="en">Arrow Keys</span></h2>
-<p><span lang="ko">화살표를 눌러 가리키는 쪽으로 내보내세요. 막힌 길을 순서대로 푸는 퍼즐입니다.</span> <span lang="en">Tap arrows to slide them out. Find the right order and clear the board.</span></p>
-<p class="links"><a href="arrow-keys/privacy.html"><span class="vh"><span lang="ko">방향키</span> <span lang="en">Arrow Keys</span></span> <span lang="ko">개인정보처리방침</span> <span lang="en">Privacy Policy</span></a></p>
-</div>
-</li>
-<li>
-<img src="icons/thread-by-thread.webp" width="64" height="64" alt="">
-<div>
-<h2><span lang="ko">한올한올</span> <span lang="en">Thread by Thread</span></h2>
-<p><span lang="ko">맨 위에 놓인 실부터 한 올씩 뽑아 보세요. 뽑은 실로 십자수 그림을 완성하는 퍼즐입니다.</span> <span lang="en">Find the thread on top, pull them out one by one, and stitch little pictures.</span></p>
-<p class="links"><a href="thread-by-thread/privacy.html"><span class="vh"><span lang="ko">한올한올</span> <span lang="en">Thread by Thread</span></span> <span lang="ko">개인정보처리방침</span> <span lang="en">Privacy Policy</span></a></p>
-</div>
-</li>
-<li>
-<img src="icons/backinplace.webp" width="64" height="64" alt="">
-<div>
-<h2><span lang="ko">제자리</span> <span lang="en">Back in Place</span></h2>
-<p><span lang="ko">방바닥에 쌓인 물건을 상자에 담아 보세요. 어질러진 방이 말끔해지는 정리 퍼즐입니다.</span> <span lang="en">Pop the things on the floor into their boxes and turn a messy room tidy again.</span></p>
-<p class="links"><a href="backinplace/privacy.html"><span class="vh"><span lang="ko">제자리</span> <span lang="en">Back in Place</span></span> <span lang="ko">개인정보처리방침</span> <span lang="en">Privacy Policy</span></a></p>
-</div>
-</li>
-<li>
-<img src="icons/grainbygrain.webp" width="64" height="64" alt="">
-<div>
-<h2><span lang="ko">알알이</span> <span lang="en">Grain by Grain</span></h2>
-<p><span lang="ko">색 모래를 알맞은 순서로 부어 보세요. 유리병 속에 숨은 그림이 알알이 완성됩니다.</span> <span lang="en">Pour colored sand in the right order and reveal the picture hidden in each jar.</span></p>
-<p class="links"><a href="grainbygrain/privacy.html"><span class="vh"><span lang="ko">알알이</span> <span lang="en">Grain by Grain</span></span> <span lang="ko">개인정보처리방침</span> <span lang="en">Privacy Policy</span></a></p>
-</div>
-</li>
-<li>
-<img src="icons/panebypane.webp" width="64" height="64" alt="">
-<div>
-<h2><span lang="ko">햇살창</span> <span lang="en">Pane by Pane</span></h2>
-<p><span lang="ko">번호에 맞는 색 유리를 끼워 보세요. 마지막 조각까지 채우면 창으로 햇살이 들어옵니다.</span> <span lang="en">Fill stained glass by number, one pane at a time, until the sun shines through.</span></p>
-<p class="links"><a href="panebypane/privacy.html"><span class="vh"><span lang="ko">햇살창</span> <span lang="en">Pane by Pane</span></span> <span lang="ko">개인정보처리방침</span> <span lang="en">Privacy Policy</span></a></p>
-</div>
-</li>
-<li>
-<img src="icons/slicebyslice.webp" width="64" height="64" alt="">
-<div>
-<h2><span lang="ko">싹둑</span> <span lang="en">Slice by Slice</span></h2>
-<p><span lang="ko">박자에 맞춰 원자부터 우주까지 무엇이든 썰어 보세요. 커다란 고양이 발로 자르는 게임입니다.</span> <span lang="en">Slice everything from atoms to galaxies, right on the beat, with a giant cat paw.</span></p>
-<p class="links"><a href="slicebyslice/privacy.html"><span class="vh"><span lang="ko">싹둑</span> <span lang="en">Slice by Slice</span></span> <span lang="ko">개인정보처리방침</span> <span lang="en">Privacy Policy</span></a></p>
-</div>
-</li>
-</ul>
-
-<footer>
-<p><span lang="ko">문의</span> <span lang="en">Contact</span> <a href="mailto:bomulkids0404@gmail.com">bomulkids0404@gmail.com</a></p>
-<p><span lang="ko">Google Play 개발자 이름</span> <span lang="en">Google Play developer name</span> Tencade</p>
-</footer>
-</main>
+<div class="wrap home"><header class="top"><a class="brand" href="/">Tencade</a><nav class="langs" aria-label="Language"><a href="/" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/de/" hreflang="de" lang="de">Deutsch</a></nav></header>
+<p class="ask" id="ask" hidden></p>
+<main><h1 class="hello">혼자서도 둘이서도 즐기는 작은 게임</h1>
+<p class="lead">광고는 있지만 결제하는 것은 없습니다.</p><p class="lead">출시 준비 중</p>
+<ul class="table">
+<li class="game grainbygrain wide"><img class="obj" src="/look/grainbygrain.webp" width="760" height="384" alt="" decoding="async"><div class="say"><h2><a href="/grainbygrain/"><img class="name" src="/look/grainbygrain-ko.webp" width="420" height="169" alt="알알이" decoding="async"></a></h2><p>색 모래를 차례로 부어 유리병 속 그림을 완성하는 퍼즐</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game backinplace wide"><img class="obj" src="/look/backinplace.webp" width="760" height="550" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/backinplace/"><img class="name" src="/look/backinplace-ko.webp" width="420" height="132" alt="제자리" loading="lazy" decoding="async"></a></h2><p>바닥에 쌓인 물건을 상자에 담아 방을 치우는 정리 퍼즐</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game meowhem wide"><img class="obj" src="/look/meowhem.webp" width="760" height="416" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/meowhem/"><img class="name" src="/look/meowhem-ko.webp" width="420" height="184" alt="냥장판" loading="lazy" decoding="async"></a></h2><p>고양이 둘, 뇌세포 하나. 집사 몰래 사고 치는 2인 게임</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game high10 wide"><img class="obj" src="/look/high10.webp" width="760" height="571" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/high10/"><img class="name" src="/look/high10-ko.webp" width="520" height="196" alt="하이텐" loading="lazy" decoding="async"></a></h2><p>두부 대 칼, 촛불 대 입김. 역할이 다른 60초 3D 대결</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game postcard-puzzle wide"><img class="obj" src="/look/postcard-puzzle.webp" width="760" height="458" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/postcard-puzzle/">엽서 퍼즐</a></h2><p>흩어진 조각의 자리를 바꿔 그림엽서를 완성하는 퍼즐</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game arrow-keys side right"><img class="obj" src="/look/arrow-keys.webp" width="680" height="642" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/arrow-keys/"><img class="name" src="/look/arrow-keys-ko.webp" width="360" height="230" alt="방향키" loading="lazy" decoding="async"></a></h2><p>화살표를 하나씩 내보내 키보드를 비우는 퍼즐</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game thread-by-thread side "><img class="obj" src="/look/thread-by-thread.webp" width="600" height="698" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/thread-by-thread/"><img class="name" src="/look/thread-by-thread-ko.webp" width="420" height="156" alt="한올한올" loading="lazy" decoding="async"></a></h2><p>맨 위의 실부터 뽑아 십자수 그림을 완성하는 퍼즐</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game panebypane side right"><img class="obj" src="/look/panebypane.webp" width="560" height="640" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/panebypane/"><img class="name" src="/look/panebypane-ko.webp" width="420" height="163" alt="햇살창" loading="lazy" decoding="async"></a></h2><p>번호에 맞는 색 유리를 끼워 창을 완성하는 색칠 게임</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game nookbynook wide"><img class="obj" src="/look/nookbynook.webp" width="640" height="585" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/nookbynook/"><img class="name" src="/look/nookbynook-ko.webp" width="420" height="167" alt="샅샅이" loading="lazy" decoding="async"></a></h2><p>찾을 때마다 색이 돌아오는 흑백 숨은그림찾기</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game scrubbyscrub side "><img class="obj" src="/look/scrubbyscrub.webp" width="640" height="677" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/scrubbyscrub/"><img class="name" src="/look/scrubbyscrub-ko.webp" width="460" height="168" alt="쓱싹쓱싹" loading="lazy" decoding="async"></a></h2><p>때 묻은 물건을 손가락으로 문질러 닦는 청소 퍼즐</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game snipbysnip side right"><img class="obj" src="/look/snipbysnip.webp" width="600" height="747" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/snipbysnip/"><img class="name" src="/look/snipbysnip-ko.webp" width="420" height="119" alt="싹둑싹둑" loading="lazy" decoding="async"></a></h2><p>풍선에 매달린 케이크를 그어 손님에게 나눠 주는 퍼즐</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game scoopbyscoop side right"><img class="obj" src="/look/scoopbyscoop.webp" width="640" height="624" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/scoopbyscoop/"><img class="name" src="/look/scoopbyscoop-ko.webp" width="460" height="166" alt="한줌한줌" loading="lazy" decoding="async"></a></h2><p>알갱이를 국자로 떠서 주문한 개수에 꼭 맞추는 퍼즐</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game pawbypaw side "><img class="obj" src="/look/pawbypaw.webp" width="640" height="605" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/pawbypaw/"><img class="name" src="/look/pawbypaw-ko.webp" width="420" height="162" alt="와르르" loading="lazy" decoding="async"></a></h2><p>선반 위의 물건을 고양이 앞발로 톡톡 떨어뜨리는 퍼즐</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+<li class="game slicebyslice last"><img class="obj" src="/look/slicebyslice.webp" width="760" height="712" alt="" loading="lazy" decoding="async"><div class="say"><h2><a href="/slicebyslice/"><img class="name" src="/look/slicebyslice-ko.webp" width="420" height="161" alt="냥발사" loading="lazy" decoding="async"></a></h2><p>고양이 발톱을 쏘아 올려 행성까지 자르는 액션 게임</p><span class="more" aria-hidden="true">하는 방법 보기</span></div></li>
+</ul></main></div>
+<footer class="foot"><div class="wrap"><section class="kids"><img src="/icons/bomulkids.webp" width="72" height="72" alt="" loading="lazy"><div>아이와 함께 쓰는 앱<h2><a href="/bomulkids/">보물키즈</a></h2><p>아이가 직접 일과를 끝내고, 모은 별로 알콩이를 키우는 일과표입니다.</p></div></section><p><a href="/privacy.html">보물키즈 개인정보처리방침</a></p><p>문의 <a href="mailto:bomulkids0404@gmail.com">bomulkids0404@gmail.com</a></p></div></footer>
+<script>(function(){var L=["ko","en","ja","de"],A=["이 페이지를 한국어로 보기","Read this page in English","このページを日本語で見る","Diese Seite auf Deutsch lesen"],U=["/","/en/","/ja/","/de/"],q=/[?&]lang=(\w\w)/.exec(location.search),k=q?L.indexOf(q[1]):-1;if(k>=0){if(k!=0)location.replace(U[k]);return}k=L.indexOf((navigator.language||'').slice(0,2).toLowerCase());if(k<0)k=1;if(k!=0){var p=document.getElementById('ask'),a=document.createElement('a');a.href=U[k];a.lang=L[k];a.textContent=A[k];p.appendChild(a);p.hidden=false}})()</script>
 </body>
 </html>
